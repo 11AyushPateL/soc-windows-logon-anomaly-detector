@@ -1,0 +1,28 @@
+# Bytecode / build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Test and coverage output
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Tool output (regenerate with: python -m soc_logon_detect sample_data/logons.json)
+out/
+
+# Real evidence must never be committed
+*.evtx
+logons*.json
+logons*.csv
+!sample_data/logons.json
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

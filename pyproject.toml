@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-logon-detect"
+version = "1.0.0"
+description = "SOC triage tool: detect brute force, credential compromise, and lateral movement in Windows logon telemetry."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ayush Patel" }]
+keywords = ["soc", "dfir", "windows-event-log", "detection-engineering", "mitre-attack"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+soc-logon-detect = "soc_logon_detect.cli:main"
+
+[tool.setuptools]
+packages = ["soc_logon_detect"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

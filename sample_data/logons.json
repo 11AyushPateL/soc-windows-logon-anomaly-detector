@@ -1,0 +1,270 @@
+[
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T02:00:00.0000000Z",
+    "TargetUserName": "svc_backup",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.9",
+    "ProcessName": "C:\\Windows\\System32\\lsass.exe"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T01:00:00.0000000Z",
+    "TargetUserName": "WKS-014$",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T02:14:37.0000000Z",
+    "TargetUserName": "svc_backup",
+    "Computer": "SRV-FS01",
+    "LogonType": 2,
+    "IpAddress": "::1",
+    "ProcessName": "C:\\Windows\\System32\\winlogon.exe"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:10:04.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:10:19.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:10:41.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:11:02.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:11:38.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:12:15.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T03:14:50.0000000Z",
+    "TargetUserName": "administrator",
+    "Computer": "SRV-DC01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.23",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T08:12:31.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 2,
+    "IpAddress": "10.20.4.31",
+    "ProcessName": "C:\\Windows\\System32\\winlogon.exe"
+  },
+  {
+    "EventID": 4672,
+    "TimeCreated": "2026-12-14T08:12:32.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 2,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T09:02:11.0000000Z",
+    "TargetUserName": "k.desai",
+    "Computer": "WKS-022",
+    "LogonType": 2,
+    "IpAddress": "10.20.4.55",
+    "ProcessName": "C:\\Windows\\System32\\winlogon.exe"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T09:30:02.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T10:15:00.0000000Z",
+    "TargetUserName": "s.iyer",
+    "Computer": "WKS-014",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T10:22:00.0000000Z",
+    "TargetUserName": "s.iyer",
+    "Computer": "WKS-022",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T10:41:00.0000000Z",
+    "TargetUserName": "s.iyer",
+    "Computer": "SRV-FS01",
+    "LogonType": 3,
+    "IpAddress": "10.20.4.31"
+  },
+  {
+    "EventID": 4648,
+    "TimeCreated": "2026-12-14T11:05:19.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 2,
+    "IpAddress": "10.20.4.31",
+    "ProcessName": "C:\\Windows\\System32\\runas.exe"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T13:05:44.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 2,
+    "IpAddress": "::1",
+    "ProcessName": "C:\\Windows\\System32\\winlogon.exe"
+  },
+  {
+    "EventID": 4648,
+    "TimeCreated": "2026-12-14T15:47:00.0000000Z",
+    "TargetUserName": "d.mehta",
+    "Computer": "WKS-014",
+    "LogonType": 9,
+    "IpAddress": "10.20.4.31",
+    "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T16:20:33.0000000Z",
+    "TargetUserName": "k.desai",
+    "Computer": "SRV-APP01",
+    "LogonType": 3,
+    "IpAddress": "198.51.100.7"
+  },
+  {
+    "EventID": 4634,
+    "TimeCreated": "2026-12-14T17:41:10.0000000Z",
+    "TargetUserName": "a.patel",
+    "Computer": "WKS-014",
+    "LogonType": 2,
+    "IpAddress": "::1"
+  },
+  {
+    "EventID": 4634,
+    "TimeCreated": "2026-12-14T18:22:03.0000000Z",
+    "TargetUserName": "k.desai",
+    "Computer": "WKS-022",
+    "LogonType": 2,
+    "IpAddress": "10.20.4.55"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T22:30:51.0000000Z",
+    "TargetUserName": "m.rao",
+    "Computer": "WKS-019",
+    "LogonType": 10,
+    "IpAddress": "10.20.4.77"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:02.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:11.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:19.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:27.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:36.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-14T23:41:58.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44",
+    "Status": "0xC000006A"
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-14T23:42:10.0000000Z",
+    "TargetUserName": "j.smith",
+    "Computer": "WKS-031",
+    "LogonType": 3,
+    "IpAddress": "203.0.113.44"
+  }
+]
